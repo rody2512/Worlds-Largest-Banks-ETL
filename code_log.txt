@@ -1,0 +1,10 @@
+2026-12-26 04:33:25 : Preliminaries complete. Initiating ETL process
+2026-12-26 04:33:28 : Data extraction complete. Initiating Transformation process
+2026-12-26 04:33:30 : Data transformation complete. Initiating Loading process
+2026-12-26 04:33:30 : Data saved to CSV file
+2026-12-26 04:33:30 : Data loaded to Database as a table. Executing queries
+2026-12-26 04:33:30 : SQL query executed successfully
+2026-12-26 04:33:30 : SQL query executed successfully
+2026-12-26 04:33:30 : SQL query executed successfully
+2026-12-26 04:33:30 : SQL query executed successfully
+2026-12-26 04:33:30 : Process Complete
